@@ -16,9 +16,9 @@ Here we're essentially grabbing the SkyAtmosphere's brightness, inverting it and
 
 ![Emissive Material Graph](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/Emiss_01.png)
 
-**NOTE:** You can test to see if your material toggles correctly in the editor by rotating the Directional Light (Ctrl + L).
-
 As you can see here, you can combine this with a mask texture to specify where the emission should be.
+
+**NOTE:** You can test to see if your material toggles correctly in the editor by rotating the Directional Light (Ctrl + L).
 
 For more information on how to set up an Emissive material, check the UE4 Documentation:
 [Using the Emissive Material Input](https://docs.unrealengine.com/4.27/en-US/RenderingAndGraphics/Materials/HowTo/EmissiveGlow/)
