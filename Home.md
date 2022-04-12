@@ -1,0 +1,4 @@
+# Welcome to the Session_Template wiki!
+Pages
+- Importing the Session Sky, SFX and Post Processing maps into your Project
+- Automatic light syncing with the Day/Night cycle
