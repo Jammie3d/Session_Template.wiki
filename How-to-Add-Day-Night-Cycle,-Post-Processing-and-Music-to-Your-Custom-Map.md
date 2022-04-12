@@ -1,5 +1,3 @@
-# How to Add Day/Night Cycle, Post Processing and Music to Your Custom Map
-
 ## Step 1 - Folder Structure
 This method is very similar to how the GameMode and PMAT dummy files work. You will need to create these folders in your project:
 
