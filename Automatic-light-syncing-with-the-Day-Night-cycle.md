@@ -9,4 +9,14 @@ If done correctly they will automatically toggle off during the day, and on at n
 ![Actor Tag Screenshot](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/ActorTag.png)
 
 ## Emissive Materials
-TODO
+
+You may also want to change the emissive properties of a material when the time of day changes.
+
+Here we're essentially grabbing the SkyAtmosphere's brightness, inverting it and then using it to drive the strength of our Emission.
+
+![Emissive Material Graph](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/Emiss_01.png)
+
+As you can see here, you can combine this with a mask texture to specify where the emission should be.
+
+For more information on how to set up an Emissive material, check the UE4 Documentation:
+[Using the Emissive Material Input](https://docs.unrealengine.com/4.27/en-US/RenderingAndGraphics/Materials/HowTo/EmissiveGlow/)
