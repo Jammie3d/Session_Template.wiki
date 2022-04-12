@@ -59,8 +59,11 @@ Make sure that your Project settings are set correctly.
 Project Settings > Engine > Rendering > Lighting
 
 Allow Static Lighting = False
+
 Generate Mesh Distance Fields = True
+
 Eight Bit Mesh Distance Fields = True
+
 Light Propogation Volumes = True
 
 Save all, Cook and remember not to copy the Art or Data folder over.
