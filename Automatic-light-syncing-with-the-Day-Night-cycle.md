@@ -1,5 +1,3 @@
-# Automatic light syncing with the Day/Night cycle
-
 ## Actor Tags
 
 When using Session's built in Sky you just need to set the Actor tag to `NightLight` on the lights that you want.
