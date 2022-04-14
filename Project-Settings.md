@@ -1,6 +1,6 @@
 # Materials
 
-In order for Materials to cook properly you will need to set `Share Material Shader Code` to false.
+In order for Materials to cook properly you will need to set `Share Material Shader Code` to False.
 
 ![Share Material Shader Code](https://user-images.githubusercontent.com/60801006/163379449-d1a6ef23-3b62-45ea-b68f-45a7201cb576.png)
 
@@ -18,7 +18,7 @@ You should also ensure that all lights in your scene are set to movable.
 
 # Collisions
 
-It is also reccomended that you set your collision complexity to use `Complex as Simple`.
+It is also reccomended that you set your collision complexity to use `Use Simple Collision as Complex`.
 
 Project Settings > Engine > Physics > Simulations
 
