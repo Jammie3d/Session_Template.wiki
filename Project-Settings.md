@@ -20,7 +20,7 @@ You should also ensure that all lights in your scene are set to movable.
 
 # Collisions
 
-It is also reccomended that you set your collision complexity to use `Use Simple Collision As Complex`.
+It is also reccomended that you set your collision complexity to `Use Simple Collision As Complex`.
 
 Project Settings > Engine > Physics > Simulation
 
