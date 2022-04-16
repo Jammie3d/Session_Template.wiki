@@ -8,10 +8,14 @@ Youtube Video: [UE4 - Tutorial - Custom Collisions!](https://youtu.be/YxVFChB3ox
 
 # Examples
 ## Basic Ledge
-![Basic ledge with no collision](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/collisions/Basic_Ledge_01.png)
+![Basic ledge without collision](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/collisions/Basic_Ledge_01.png)
 
 ![Basic ledge with collision](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/collisions/Basic_Ledge_02.png)
 ## Handrail
+![Handrail without collision](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/collisions/Handrail_01.png)
+
+![Handrail with collision](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/collisions/Handrail_02.png)
+
 ## Curved Ledge
 ## Transition
 
