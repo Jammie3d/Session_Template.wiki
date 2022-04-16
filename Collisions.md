@@ -17,6 +17,10 @@ Youtube Video: [UE4 - Tutorial - Custom Collisions!](https://youtu.be/YxVFChB3ox
 ![Handrail with collision](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/collisions/Handrail_02.png)
 
 ## Curved Ledge
+![Curved ledge without collision](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/collisions/Curved_Ledge_01.png)
+
+![Curved ledge with collision](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/collisions/Curved_Ledge_02.png)
+
 ## Transition
 
 # Techniques
