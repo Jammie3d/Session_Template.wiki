@@ -1,4 +1,5 @@
-# Mapping
+# Session Modding Wiki
+## Mapping
 - [Project Settings](https://github.com/JammieDodgerr/Session_Template/wiki/Project-Settings)
 - [Collisions](https://github.com/JammieDodgerr/Session_Template/wiki/Collisions)
 - [How to Add Day Night Cycle, Post Processing and Music to Your Custom Map](https://github.com/JammieDodgerr/Session_Template/wiki/How-to-Add-Day-Night-Cycle,-Post-Processing-and-Music-to-Your-Custom-Map)
