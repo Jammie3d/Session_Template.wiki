@@ -18,7 +18,7 @@ This is a quick and effective way to create collsions, here we are selecting the
 6. In Edit mode with the new Object select all (A) then Mesh > Split > Faces by Edges.
 7. In Object mode add a solidify modifier and adjust the thickness until it covers what it should.
 8. Then back in Edit mode go to Mesh > Separate > By loose parts.
-9. Parent the new collision meshes to your obstacle mesh
+9. Parent the new collision meshes to your obstacle mesh (Crtl + P).
 10. Batch rename the collision meshes to add the `UCX_` prefix.
 11. Batch rename the collision meshes find/replace `.0` with `_`.
 
