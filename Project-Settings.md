@@ -7,9 +7,10 @@ Project Settings > Project > Packaging
 ![Share Material Shader Code](https://user-images.githubusercontent.com/60801006/163379449-d1a6ef23-3b62-45ea-b68f-45a7201cb576.png)
 
 # Lighting
-![Lighting Settings](https://user-images.githubusercontent.com/60801006/163379852-9170edb6-7873-48eb-8f19-75efe4a0e8df.png)
 
 Project Settings > Engine > Rendering > Lighting
+
+![Lighting Settings](https://user-images.githubusercontent.com/60801006/163379852-9170edb6-7873-48eb-8f19-75efe4a0e8df.png)
 
 - Allow Static Lighting = False
 - Generate Mesh Distance Fields = True
@@ -25,4 +26,3 @@ It is also reccomended that you set your collision complexity to `Use Simple Col
 Project Settings > Engine > Physics > Simulation
 
 ![Use Simple Collision as Complex](https://user-images.githubusercontent.com/60801006/163379971-ef61555b-6686-43ad-a0ee-57bdf424b1dc.png)
-
