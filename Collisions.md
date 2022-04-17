@@ -5,6 +5,25 @@ Youtube Video: [UE4 - Tutorial - Custom Collisions!](https://youtu.be/YxVFChB3ox
 
 <a href="https://youtu.be/YxVFChB3oxY"><img src ="https://i.ytimg.com/vi/YxVFChB3oxY/maxresdefault.jpg" width="50%"></a>
 
+# Modelling Techniques (Blender)
+## Solidify Top Faces
+This is a quick and effective way to create collsions, here we are selecting the top faces of our obstacles, separating each face and solidifying/extruding them downwards.
+
+1. Go to Orthographic Top View Numpad 5, Numpad 7.
+2. Make sure X-ray mode is disabled.
+3. In Edit mode select all faces with box select (B, click and drag).
+    * Once you have your selection you are free to move the camera and re-enable Xray mode.
+4. Duplicate your selection (Shift D + Right Click) and separate (P - Selection) so that they are a new Object.
+5. Now's a good time to optimize the mesh if needed, apply/remove any modifiers, remove any unnessecary loop cuts and simplify the geometry as much as possible.
+6. In Edit mode with the new Object select all (A) then Mesh > Split > Faces by Edges.
+7. In Object mode add a solidify modifier and adjust the thickness until it covers what it should.
+8. Then back in Edit mode go to Mesh > Separate > By loose parts.
+9. Parent the new collision meshes to your obstacle mesh
+10. Batch rename the collision meshes to add the `UCX_` prefix.
+11. Batch rename the collision meshes find/replace `.0` with `_`.
+
+## Box Modelling
+This is mostly useful for Handrails and flatbars, the basic idea is to re-create your obstacle using simple boxes.
 
 # Examples
 ## Basic Ledge
@@ -26,7 +45,3 @@ Youtube Video: [UE4 - Tutorial - Custom Collisions!](https://youtu.be/YxVFChB3ox
 ![Quarter Pipe without collision](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/collisions/QuarterPipe_01.png)
 
 ![Quarter Pipe with collision](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/collisions/QuarterPipe_02.png)
-
-# Techniques
-## Box Modelling
-## Solidify Top Faces
