@@ -15,8 +15,8 @@ This is a quick and effective way to create collsions, here we are selecting the
     * Once you have your selection you are free to move the camera and re-enable Xray mode.
 4. Duplicate your selection (Shift D + Right Click) and separate (P - Selection) so that they are a new Object.
 5. Now's a good time to optimize the mesh if needed, apply/remove any modifiers, remove any unnessecary loop cuts and simplify the geometry as much as possible.
-6. In Edit mode with the new Object select all (A) then Mesh > Split > Faces by Edges.
-7. In Object mode add a solidify modifier and adjust the thickness until it covers what it should.
+6. In Edit mode with the new object, Select All (A) then Mesh > Split > Faces by Edges.
+7. In Object mode add a Solidify Modifier and adjust the thickness until it covers what it should.
 8. Then back in Edit mode go to Mesh > Separate > By loose parts.
 9. Parent the new collision meshes to your obstacle mesh (Crtl + P).
 10. Batch rename the collision meshes to add the `UCX_` prefix.
