@@ -11,7 +11,7 @@ This is a quick and effective way to create collsions, here we are selecting the
 
 1. Go to Orthographic Top View Numpad 5, Numpad 7.
 2. Make sure X-ray mode is disabled.
-3. In Edit mode select all faces with box select (B, click and drag).
+3. In Edit mode select all top faces with box select (B, click and drag).
     * Once you have your selection you are free to move the camera and re-enable Xray mode.
 4. Duplicate your selection (Shift D + Right Click) and separate (P - Selection) so that they are a new Object.
 5. Now's a good time to optimize the mesh if needed, apply/remove any modifiers, remove any unnessecary loop cuts and simplify the geometry as much as possible.
