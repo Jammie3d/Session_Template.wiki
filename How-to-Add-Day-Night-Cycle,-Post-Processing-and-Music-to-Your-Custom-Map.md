@@ -82,7 +82,7 @@ Right click and add a Blueprint Class, select Actor as the Parent Class and name
 
 ![PBP_MusicSelector](https://user-images.githubusercontent.com/60801006/164297753-54d33013-b834-4af2-9fef-cb7da698b804.png)
 
-In your Level Blueprint add a `Spawn Actor from Class` and attach it to the `EventBeginPlay` node, set Class to the `PBP_MusicSelector` we just made, Right click on Spawn Transform and choose Promote to Variable.
+In your Level Blueprint add a `Spawn Actor from Class` and attach it to the `EventBeginPlay` node, set Class to the `PBP_MusicSelector` then right click on `Spawn Transform` and choose `Promote to Variable`.
 
 ![Opening Level Blueprint](https://user-images.githubusercontent.com/60801006/164298763-a85ff72e-6126-4f61-8bd9-206dca25464b.png)
 
