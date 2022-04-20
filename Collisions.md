@@ -9,18 +9,17 @@ Youtube Video: [UE4 - Tutorial - Custom Collisions!](https://youtu.be/YxVFChB3ox
 ## Solidify Top Faces
 This is a quick and effective way to create collsions, here we are selecting the top faces of our obstacles, separating each face and solidifying/extruding them downwards.
 
-1. Go to Orthographic Top View Numpad 5, Numpad 7.
+1. Go to Orthographic Top View (Numpad 5, Numpad 7).
 2. Make sure X-ray mode is disabled.
 3. In Edit mode select all top faces with box select (B, click and drag).
     * Once you have your selection you are free to move the camera and re-enable Xray mode.
 4. Duplicate your selection (Shift D + Right Click) and separate (P - Selection) so that they are a new Object.
-5. Now's a good time to optimize the mesh if needed, apply/remove any modifiers, remove any unnessecary loop cuts and simplify the geometry as much as possible. Also ensure that all faces are convex and not concave (should not be a problem if they are tris or quads).
-6. In Edit mode with the new object, Select All (A) then Mesh > Split > Faces by Edges.
-7. In Object mode add a Solidify Modifier and adjust the thickness until it covers what it should.
-8. Then back in Edit mode go to Mesh > Separate > By loose parts.
-9. Parent the new collision meshes to your obstacle mesh (Crtl + P).
-10. Batch rename the collision meshes to add the `UCX_` prefix.
-11. Batch rename the collision meshes find/replace `.0` with `_`.
+5. Parent the new Object to your obstacle mesh (Crtl + P) and rename it so that it has the `UCX_` prefix.
+6. Now's a good time to optimize the mesh if needed, apply/remove any modifiers, remove any unnessecary loop cuts and simplify the geometry as much as possible. Also ensure that all faces are convex and not concave (should not be a problem if they are tris or quads).
+7. In Edit mode with the new object, Select All (A) then Mesh > Split > Faces by Edges.
+8. In Object mode add a Solidify Modifier and adjust the thickness until it covers what it should.
+9. Then back in Edit mode go to Mesh > Separate > By loose parts.
+10. Batch rename the collision meshes find/replace `.0` with `_`.
 
 ## Box Modelling
 This is mostly useful for Handrails and flatbars, the basic idea is to re-create your obstacle using simple boxes.
