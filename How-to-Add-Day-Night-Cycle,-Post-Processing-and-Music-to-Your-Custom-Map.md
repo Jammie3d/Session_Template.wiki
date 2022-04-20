@@ -1,3 +1,4 @@
+# Loading in the Dummy Levels
 ## Folder Structure
 This method is very similar to how the GameMode and PMAT dummy files work. You will need to create these folders in your Content Folder:
 
@@ -65,7 +66,29 @@ Project Settings > Engine > Rendering > Lighting
 
 Save all, Cook and remember not to copy the Art or Data folder over.
 
-## Bonus - Actors included in these dummy files
+# Adding Music Without the NYC01_SFX Map (Optional)
+
+If you would like to load in the music player but not the ambient city sounds it's possible by referencing the `PBP_MusicSelector` with a dummy Blueprint Actor.
+
+Firstly, if you have `NYC01_SFX` loaded you no longer need it, simply remove it from the Levels List (Window > Levels).
+
+Then add the following folders to your root Content folder:
+
+`Audio\Music\`
+
+Right click and add a Blueprint Class, select Actor as the Parent Class and name it `PBP_MusicSelector`.
+
+![Parent Class](https://user-images.githubusercontent.com/60801006/164298338-45108897-ae9c-47d8-a67e-c2fbd2e5eaff.png)
+
+![PBP_MusicSelector](https://user-images.githubusercontent.com/60801006/164297753-54d33013-b834-4af2-9fef-cb7da698b804.png)
+
+In your Level Blueprint add a `Spawn Actor from Class` and attach it to the `EventBeginPlay` node, set Class to the `PBP_MusicSelector` we just made, Right click on Spawn Transform and choose Promote to Variable.
+
+![Opening Level Blueprint](https://user-images.githubusercontent.com/60801006/164298763-a85ff72e-6126-4f61-8bd9-206dca25464b.png)
+
+![Level Blueprint](https://user-images.githubusercontent.com/60801006/164300184-f4e2795a-a349-4e9f-a870-bc6e492a5492.png)
+
+# Bonus - Actors included in these dummy files
 ### NYC01_Sky
 
 ![NYC01_Sky](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/Bonus_01.png)
