@@ -82,13 +82,13 @@ Right click and add a Blueprint Class, select Actor as the Parent Class and name
 
 ![PBP_MusicSelector](https://user-images.githubusercontent.com/60801006/164297753-54d33013-b834-4af2-9fef-cb7da698b804.png)
 
-In your Level Blueprint add a `Spawn Actor from Class` and attach it to the `EventBeginPlay` node, set Class to the `PBP_MusicSelector` then right click on `Spawn Transform` and choose `Promote to Variable`.
+In your Level Blueprint add a `Spawn Actor from Class` and attach it to the `EventBeginPlay` node, set `Class` to the `PBP_MusicSelector` then right click on `Spawn Transform` and choose `Promote to Variable`.
 
 ![Opening Level Blueprint](https://user-images.githubusercontent.com/60801006/164298763-a85ff72e-6126-4f61-8bd9-206dca25464b.png)
 
 ![Level Blueprint](https://user-images.githubusercontent.com/60801006/164300184-f4e2795a-a349-4e9f-a870-bc6e492a5492.png)
 
-**NOTE:** As with the `Art` and `Data` folders, you should make sure not to copy the `Audio` folder from your cooked content, and make sure it's not included in your .zip file.
+**NOTE:** As with the `Art` and `Data` folders, you should make sure not to copy the `Audio` folder from your cooked content, and make sure it's not included in your final .zip file.
 
 # Bonus - Actors included in these dummy files
 ### NYC01_Sky
