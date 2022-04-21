@@ -6,7 +6,7 @@ This method is very similar to how the GameMode and PMAT dummy files work. You w
 
 ![Folder Structure](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/Sky_01.png)
 
-As with the Data folder **DO NOT** copy these folders from your Cooked Content into your session directory, or include them in your release .zip file.
+As with the `Data` folder **DO NOT** copy these folders from your Cooked Content into your session directory, or include them in your release .zip file.
 
 ## Dummy Levels
 In the Top left go to Window > Levels, this is where you can see a list of all the level files that are in your project.
@@ -55,16 +55,9 @@ Because they’re Editor Only and in the dummy file, they won't be loaded once y
 ## Final Steps
 Make sure that your Project settings are set correctly.
 
-![Project Settings](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/Sky_09.png)
+[Project Settings](https://github.com/JammieDodgerr/Session_Template/wiki/Project-Settings)
 
-Project Settings > Engine > Rendering > Lighting
-
-- Allow Static Lighting = False
-- Generate Mesh Distance Fields = True
-- Eight Bit Mesh Distance Fields = True
-- Light Propogation Volumes = True
-
-Save all, Cook and remember not to copy the Art or Data folder over.
+Save all, Cook and remember not to copy the `Art` or `Data` folder over.
 
 # Adding Music Without the NYC01_SFX Map (Optional)
 
