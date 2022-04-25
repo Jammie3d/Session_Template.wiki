@@ -14,6 +14,8 @@ You may also want to change the emissive properties of a material when the time 
 
 Here we're essentially grabbing the SkyAtmosphere's brightness, inverting it and then using it to drive the strength of our Emission.
 
+![Day/Night Check Node Closeup](https://user-images.githubusercontent.com/60801006/165182258-8849a059-479c-42eb-a978-d62b54738714.png)
+
 ![Emissive Material Graph](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/Emiss_01.png)
 
 As you can see here, you can combine this with a mask texture to specify where the emission should be.
