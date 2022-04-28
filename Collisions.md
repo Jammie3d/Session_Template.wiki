@@ -23,6 +23,7 @@ This is a quick and effective way to create collsions, here we are selecting the
 
 ## Box Modelling
 This is mostly useful for Handrails and flatbars, the basic idea is to re-create your obstacle using simple boxes.
+The 3d cursor, vertex snapping and edge snapping can be very useful when doing this.
 
 # Examples
 ## Basic Ledge
