@@ -30,6 +30,8 @@ Right Click and create a new Sound Class and name it `SNDCLASS_Sfx`.
 
 Now you just need to set `SNDCLASS_Sfx` as the Sound Class for for your Sound Waves and/or Sound Cues.
 
+As always with dummy files, make sure not to copy the `Audio` folder into your Session directory or include it with your release .zip file.
+
 **Sound Cue:**
 
 ![Sound Cue Example](https://user-images.githubusercontent.com/60801006/168697202-17b2e732-f8b2-4a6b-8157-a40e544b08b4.png)
