@@ -7,3 +7,4 @@
 - [Automatic Light Toggle with the Day Night Cycle](https://github.com/JammieDodgerr/Session_Template/wiki/Automatic-Light-Toggle-with-the-Day-Night-Cycle)
 - [Useful Blueprints](https://github.com/JammieDodgerr/Session_Template/wiki/Useful-Blueprints)
 - [How to Add RMS_TOOLSUITE in Custom Maps](https://github.com/JammieDodgerr/Session_Template/wiki/How-to-Add-RMS_TOOLSUITE-in-Custom-Maps)
+- [Lighting Troubleshooting](https://github.com/JammieDodgerr/Session_Template/wiki/Lighting-Troubleshooting)
