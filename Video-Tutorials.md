@@ -23,3 +23,7 @@
 [The Basics of UE4 Modding - Part 4 [Visual Types] (Textures, Materials, Mat Instances)](https://youtu.be/SRVjv02cS7Y)
 
 <a href="https://youtu.be/SRVjv02cS7Y"><img src ="https://i.ytimg.com/vi/SRVjv02cS7Y/hqdefault.jpg" width="35%"></a>
+
+[The Basics of UE4 Modding - Part 5 (Sound Waves, Sound Cues and Sound Classes)](https://youtu.be/KK9HgQ2ZGgk)
+
+<a href="https://youtu.be/KK9HgQ2ZGgk"><img src ="https://i.ytimg.com/vi/KK9HgQ2ZGgk/hqdefault.jpg" width="35%"></a>
