@@ -8,12 +8,12 @@
 
 ## Mapping
 
-- [Project Settings](../Project-Settings)
-- [Collisions](../Collisions)
-- [How to Add Day Night Cycle, Post Processing and Music to Your Custom Map](../How-to-Add-Day-Night-Cycle,-Post-Processing-and-Music-to-Your-Custom-Map)
-- [Automatic Light Toggle with the Day Night Cycle](../Automatic-Light-Toggle-with-the-Day-Night-Cycle)
-- [Useful Blueprints](../Useful-Blueprints)
-- [How to Add RMS_TOOLSUITE in Custom Maps](../How-to-Add-RMS_TOOLSUITE-in-Custom-Maps)
-- [Lighting Troubleshooting](../Lighting-Troubleshooting)
+- [Project Settings](../wiki/Project-Settings)
+- [Collisions](../wiki/Collisions)
+- [How to Add Day Night Cycle, Post Processing and Music to Your Custom Map](../wiki/How-to-Add-Day-Night-Cycle,-Post-Processing-and-Music-to-Your-Custom-Map)
+- [Automatic Light Toggle with the Day Night Cycle](../wiki/Automatic-Light-Toggle-with-the-Day-Night-Cycle)
+- [Useful Blueprints](../wiki/Useful-Blueprints)
+- [How to Add RMS_TOOLSUITE in Custom Maps](../wiki/How-to-Add-RMS_TOOLSUITE-in-Custom-Maps)
+- [Lighting Troubleshooting](../wiki/Lighting-Troubleshooting)
 
 ## Gear
