@@ -6,11 +6,11 @@ If you're using the ingame Sky you may notice some shadow Artifacts in your edit
 
 The easy solution is to disable `Cast Shadows` in your SkyLight. However, this will only effect things in the editor.
 
-![SkyLight Settings](https://user-images.githubusercontent.com/60801006/169900025-efebd0fc-4f64-42ee-8056-9b8977c73c78.png)
+![SkyLight Settings](https://user-images.githubusercontent.com/60801006/169901290-c7fb2db0-1edf-4a36-adc3-330cb607dfb2.png)
 
-If things look bad ingame as well you will need to adjust the `Distance Field Resolution Scale` on each effected mesh.
+If things look bad ingame as well you also need to adjust the `Distance Field Resolution Scale` on each effected mesh.
 
-![image](https://user-images.githubusercontent.com/60801006/169900426-004d8e00-2be1-4918-9b0b-bc45f7267c08.png)
+![Distance Field Resolution Scale](https://user-images.githubusercontent.com/60801006/169901441-930013eb-b07e-497e-a7c6-bb2a98b0534a.png)
 
 [UE4 Documentation: Mesh Distance Fields](https://docs.unrealengine.com/4.27/en-US/BuildingWorlds/LightingAndShadows/MeshDistanceFields/)
 
