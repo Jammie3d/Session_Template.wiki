@@ -4,7 +4,7 @@
 |:---:|:---:|
 | 0.0.0.72 | 4.27.2 |
 
-- [Video Tutorials](../Video-Tutorials)
+- [Video Tutorials](../wiki/Video-Tutorials)
 
 ## Mapping
 
