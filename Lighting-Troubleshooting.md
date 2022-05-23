@@ -1,3 +1,19 @@
+# Shadow Artifacts
+
+If you're using the ingame Sky you may notice some shadow Artifacts, this is because we're using Mesh Distance Fields.
+
+![example of bad shadows](https://user-images.githubusercontent.com/60801006/169899301-b01640c7-ea8d-43ce-9618-cc6e2c7eb4e0.png)
+
+The easy solution is to disable `Cast Shadows` in your SkyLight. However, this will only effect things in the editor.
+
+![SkyLight Settings](https://user-images.githubusercontent.com/60801006/169900025-efebd0fc-4f64-42ee-8056-9b8977c73c78.png)
+
+If things look bad ingame as well you will need to adjust the `Distance Field Resolution Scale` on effected each mesh.
+
+![image](https://user-images.githubusercontent.com/60801006/169900426-004d8e00-2be1-4918-9b0b-bc45f7267c08.png)
+
+[UE4 Documentation: Mesh Distance Fields](https://docs.unrealengine.com/4.27/en-US/BuildingWorlds/LightingAndShadows/MeshDistanceFields/)
+
 # Glowing Objects
 
 If you are using the Session ingame sky you may notice some objects glow at certain times of the day.
