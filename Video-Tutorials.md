@@ -27,3 +27,7 @@
 [The Basics of UE4 Modding - Part 5 (Sound Waves, Sound Cues and Sound Classes)](https://youtu.be/KK9HgQ2ZGgk)
 
 <a href="https://youtu.be/KK9HgQ2ZGgk"><img src ="https://i.ytimg.com/vi/KK9HgQ2ZGgk/hqdefault.jpg" width="35%"></a>
+
+[The Basics of UE4 Modding - Part 6 (Static Meshes)](https://youtu.be/_8c9WFzNpOs)
+
+<a href="https://youtu.be/_8c9WFzNpOs"><img src ="https://i.ytimg.com/vi/_8c9WFzNpOs/hqdefault.jpg" width="35%"></a>
