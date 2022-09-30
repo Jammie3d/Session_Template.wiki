@@ -1,3 +1,5 @@
+**Note:** Since version 1.0.0.32 complex collision has become a lot more reliable. However, it's still best practice to use simple collision for reliable physics and better performance.
+
 # Resources
 UE4 Documentation: [FBX Static Mesh Pipeline](https://docs.unrealengine.com/4.27/en-US/WorkingWithContent/Importing/FBX/StaticMeshes/#collision)
 
