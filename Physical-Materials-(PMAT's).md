@@ -13,7 +13,7 @@ If your mesh has simple collision and multiple material slots it will prioritize
 
 Create a `PhysicsMaterials` folder inside your `Data` folder.
 
-Right Click > `Physics `> `Physical Material`, choose `Physical Material` as the Class.
+Right Click > `Physics` > `Physical Material`, choose `Physical Material` as the Class.
 
 Rename it to match a PMAT from the [List](#list-of-session-pmats) below.
 
