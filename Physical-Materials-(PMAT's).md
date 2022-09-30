@@ -63,6 +63,8 @@ Session's PMAT files are located in `Content\Data\PhysicsMaterials`.
 
 `PMAT_Manhole`
 
+`PMAT_Metal`
+
 `PMAT_Metal_Hollow`
 
 `PMAT_MetalBarrier`
@@ -78,6 +80,8 @@ Session's PMAT files are located in `Content\Data\PhysicsMaterials`.
 `PMAT_ObjectPlacementPlacedObject`
 
 `PMAT_Pavement`
+
+`PMAT_Plastic`
 
 `PMAT_Rail`
 
