@@ -1,3 +1,19 @@
+# Game Mode
+
+We need to link to the Session game mode so that we can control the skater in our custom maps.
+
+Firstly add the `Data` folder within your projects `Content` folder.
+
+Then in the `Data` folder, right click to add a Blueprint Class and choose Game Mode Base, name it `PBP_InGameSessionGameMode`.
+
+Now, in the World Settings tab, set the Game Mode Override to `PBP_InGameSessionGameMode`.
+
+![image](https://user-images.githubusercontent.com/60801006/193433205-eabb55fd-ec97-4d97-ad2c-d7afa53c37b7.png)
+
+I would also recommend setting the Default GameMode in your Project Settings under Maps and Modes, as well as your Default Maps.
+
+![image](https://user-images.githubusercontent.com/60801006/193433306-0cb6f097-fbb3-4d95-a056-a08e8b9097b2.png)
+
 # Materials
 
 In order for Materials to cook properly you will need to set `Share Material Shader Code` to False.
