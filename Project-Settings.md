@@ -14,6 +14,8 @@ I would also recommend setting the Default GameMode in your Project Settings und
 
 ![image](https://user-images.githubusercontent.com/60801006/193433306-0cb6f097-fbb3-4d95-a056-a08e8b9097b2.png)
 
+**Note:** Make sure that you do not include the `Data` folder in your .zip file when sharing your map.
+
 # Materials
 
 In order for Materials to cook properly you will need to set `Share Material Shader Code` to False.
