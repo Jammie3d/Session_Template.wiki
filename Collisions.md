@@ -28,6 +28,9 @@ This is mostly useful for Handrails and flatbars, the basic idea is to re-create
 The 3d cursor, vertex snapping and edge snapping can be very useful when doing this.
 
 # Examples
+
+**Note:** Each colour represents a separate collision mesh.
+
 ## Basic Ledge
 ![Basic ledge without collision](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/collisions/Basic_Ledge_01.png)
 
