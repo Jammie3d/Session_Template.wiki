@@ -6,7 +6,8 @@ When using Session's built in Sky you simply need to set the Actor tag to `Night
 
 If done correctly they will automatically toggle off during the day, and on at night.
 
-![Actor Tag Screenshot](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/ActorTag.png)
+![Actor Tag Screenshot](https://user-images.githubusercontent.com/60801006/222936589-978428e5-55fd-4c3b-bca0-8bc09701052f.png)
+
 
 ## Emissive Materials
 
@@ -16,7 +17,7 @@ Here we're essentially grabbing the SkyAtmosphere's brightness, inverting it and
 
 ![Day/Night Check Node Closeup](https://user-images.githubusercontent.com/60801006/165182258-8849a059-479c-42eb-a978-d62b54738714.png)
 
-![Emissive Material Graph](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/Emiss_01.png)
+![Emissive Material Graph](https://user-images.githubusercontent.com/60801006/222936604-cad62e54-38f4-4f58-b44a-51e32a83e32c.png)
 
 As you can see here, you can combine this with a mask texture to specify where the emission should be.
 
