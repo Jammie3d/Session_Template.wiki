@@ -2,7 +2,7 @@
 
 | Current Session Version | Current Unreal Engine Version |
 |:---:|:---:|
-| 1.0.0.34 | 4.27.2 |
+| 1.0.0.56 | 4.27.2 |
 
 - [Video Tutorials](../wiki/Video-Tutorials)
 
