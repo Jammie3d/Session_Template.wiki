@@ -32,21 +32,21 @@ The 3d cursor, vertex snapping and edge snapping can be very useful when doing t
 **Note:** Each colour represents a separate collision mesh.
 
 ## Basic Ledge
-![Basic ledge without collision](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/collisions/Basic_Ledge_01.png)
+![Basic ledge without collision](https://user-images.githubusercontent.com/60801006/222936858-ac459678-4975-47b5-80a8-170adb7a1948.png)
 
-![Basic ledge with collision](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/collisions/Basic_Ledge_02.png)
+![Basic ledge with collision](https://user-images.githubusercontent.com/60801006/222936860-02306c1c-be9a-4e2d-b371-8aa56f572916.png)
+
 ## Handrail
-![Handrail without collision](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/collisions/Handrail_01.png)
+![Handrail without collision](https://user-images.githubusercontent.com/60801006/222936866-9fab76b6-1346-42c3-88b8-276f7e74f31e.png)
 
-![Handrail with collision](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/collisions/Handrail_02.png)
+![Handrail with collision](https://user-images.githubusercontent.com/60801006/222936873-63a65a4d-94e2-4f63-ac15-b537f4911be7.png)
 
 ## Curved Ledge
-![Curved ledge without collision](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/collisions/Curved_Ledge_01.png)
+![Curved ledge without collision](https://user-images.githubusercontent.com/60801006/222936880-9c08ad32-b4e9-4da9-be2e-3a547b41b174.png)
 
-![Curved ledge with collision](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/collisions/Curved_Ledge_02.png)
+![Curved ledge with collision](https://user-images.githubusercontent.com/60801006/222936881-91410437-92ec-4dcf-a086-19d482eef7bc.png)
 
 ## Transition
+![Quarter Pipe without collision](https://user-images.githubusercontent.com/60801006/222936890-971e393f-6d0a-4766-ad40-6e3a7bdcf59e.png)
 
-![Quarter Pipe without collision](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/collisions/QuarterPipe_01.png)
-
-![Quarter Pipe with collision](https://github.com/JammieDodgerr/Session_Template/blob/main/Wiki/img/collisions/QuarterPipe_02.png)
+![Quarter Pipe with collision](https://user-images.githubusercontent.com/60801006/222936892-c516483b-a0ac-4f76-8e1c-274aeb1bb8c5.png)
