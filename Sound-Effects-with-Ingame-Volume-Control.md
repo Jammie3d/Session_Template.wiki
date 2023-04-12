@@ -10,6 +10,8 @@ Right Click and create a new Sound Class and name it `SNDCLASS_Sfx`.
 
 Now you just need to set `SNDCLASS_Sfx` as the Sound Class for for your Sound Waves and/or Sound Cues.
 
+If you would like to have your sounds controlled by the Ambience volume slider instead, simply rename `SNDCLASS_Sfx` to `SNDCLASS_Ambiances`
+
 As always with dummy files, make sure not to copy the `Audio` folder into your Session directory or include it with your release .zip file.
 
 **Sound Cue:**
